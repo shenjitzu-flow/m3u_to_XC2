@@ -1,0 +1,1 @@
+{"user_info": {"auth": 1, "status": "Active", "username": "user", "exp_date": "1779926400"}, "server_info": {"server_protocol": "http", "friendly_name": "GitHub Spoof"}}
